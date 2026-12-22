@@ -41,7 +41,8 @@ In fragment_blur.glsl (stored as string constants inside classes.dex), remove th
 #define DARK_CONTRAST -0.1f  
 #define DARK_TEMPERATURE -0.063f  
 #define DARK_SATURATION -0.18f  
-![error lines](screenshots/errorlines.jpg)
+<img width="4160" height="1920" alt="errorlines" src="https://github.com/user-attachments/assets/454b9275-3751-41c9-a2c5-c8345cd16c2e" />
+
 
 // After (Standard GLSL ES — Works on both ARM Mali & Qualcomm Adreno)  
 #define DARK_BRIGHTNESS -0.3  
@@ -58,10 +59,13 @@ In fragment_blur.glsl (stored as string constants inside classes.dex), remove th
 
 | Before Fix (Black Screen) | Logcat GLThread Error | After Fix (Working on Mali-G57) |
 | :---: | :---: | :---: |
-| ![Black screen](/screenshots/before.jpg) | ![logcatscreenshot](screenshots/logcatreport.jpg) | ![fixed](screenshots/after.jpg) |
+| <img width="1080" height="2241" alt="before" src="https://github.com/user-attachments/assets/fbe4f494-c8a0-4285-ab0f-0a6252b21fbc" />
+ | <img width="1080" height="1282" alt="logcatreport" src="https://github.com/user-attachments/assets/793e8b24-5aff-4291-a6cd-934526ce4d00" />
+ | <img width="1080" height="2241" alt="after" src="https://github.com/user-attachments/assets/b2caed80-c944-4049-9424-c477c516e433" />
+ |
 
 ---
 
 ## Tools Used
-* Android Logcat — Runtime exception & GLThread shader diagnostics
-* MT Manager — DEX string inspection, GLSL shader patching, and APK re-signing
+* **[Logcat Reader](https://play.google.com/store/apps/details?id=com.dp.logcatapp)** — Runtime exception & GLThread shader diagnostics
+* **[MT Manager](https://mt2.cn)** — DEX string inspection, GLSL shader patching, and APK re-signing
