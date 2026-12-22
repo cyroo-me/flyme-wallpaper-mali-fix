@@ -17,11 +17,11 @@ When running the *Ancient Golden Lava* live wallpaper on devices powered by ARM 
 
 ### Logcat Crash Trace
 Inspecting Android logcat revealed a GLThread OpenGL ES shader compilation failure inside assets/zsstereo/fragment_blur.glsl, assets/video/video_frag.glsl and assets/depthstereo/flagfortable.glsl:
-
-E GLThread: Error Compiling shader0:21: L0002: Undeclared variable 'f'
-E GLThread: Error Compiling shader0:22: L0002: Undeclared variable 'f'
-E GLThread: Error Compiling shader0:23: L0002: Undeclared variable 'f'
-E GLThread: Error Compiling shader0:27: L0002: Undeclared variable 'f'
+  
+E GLThread: Error Compiling shader0:21: L0002: Undeclared variable 'f'  
+E GLThread: Error Compiling shader0:22: L0002: Undeclared variable 'f'  
+E GLThread: Error Compiling shader0:23: L0002: Undeclared variable 'f'  
+E GLThread: Error Compiling shader0:27: L0002: Undeclared variable 'f'  
 ---
 
 ## Root Cause Analysis
