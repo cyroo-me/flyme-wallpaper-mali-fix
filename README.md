@@ -1,0 +1,1 @@
+# flyme-wallpaper-mali-fix
