@@ -5,10 +5,13 @@ A root-cause analysis and OpenGL ES (GLSL) compatibility fix for Linuxct's Meizu
 ---
 
 ## Credits & Attribution
-* Original Port: [Linuxct](https://xdaforums.com) — *[Meizu FlymeOS 8 Live Wallpapers XDA Thread](https://xdaforums.com)*
-* GPU Compatibility Analysis & Fix: Usman ([@cyroo-me](https://github.com))
+* Original Port: [Linuxct](https://xdaforums.com/m/4787101/) — *[Meizu FlymeOS 8 Live Wallpapers XDA Thread](https://xdaforums.com/t/5-0-meizu-flymeos-8-live-wallpapers-ported-to-any-android-device.4189493/)*
+* GPU Compatibility Analysis & Fix: Usman ([@cyroo-me](https://github.com/cyroo-me))
 
 > Note: This repository documents the technical debugging process and shader syntax patch for educational purposes. No proprietary OEM APK binaries are hosted here—please download the original port from Linuxct's official XDA thread.
+
+edited: I obtained permission from the author, Linuxct; the modified APK file is now available on my XDA forums thread.
+Patched port: [Cyroo-me](https://xdaforums.com/m/13521066/) - *[Meizu FlymeOS 8 Live Wallpaper — ARM Mali GPU Fix (Exynos & MediaTek)](https://xdaforums.com/t/mod-fix-meizu-flymeos-8-live-wallpaper-arm-mali-gpu-fix-exynos-mediatek.4814195/)*
 
 ---
 
@@ -16,7 +19,7 @@ A root-cause analysis and OpenGL ES (GLSL) compatibility fix for Linuxct's Meizu
 When running the *Ancient Golden Lava* live wallpaper on devices powered by ARM Mali GPUs (tested on MediaTek Helio G99 / Mali-G57 MC2, and previously reported by users on Helio G80 / Mali-G52 and Exynos 9611 / Mali-G72), the wallpaper renders a solid black screen on launch while continuing to work normally on Qualcomm Adreno GPUs.  
 
 ### Logcat Crash Trace
-Inspecting Android logcat revealed a GLThread OpenGL ES shader compilation failure inside assets/zsstereo/fragment_blur.glsl, assets/video/video_frag.glsl and assets/depthstereo/flagfortable.glsl:
+Inspecting Android logcat revealed a GLThread OpenGL ES shader compilation failure inside assets/zsstereo/fragment_blur.glsl, assets/video/video_frag.glsl and assets/depthstereo/fragfortable.glsl:
   
 E GLThread: Error Compiling shader0:21: L0002: Undeclared variable 'f'  
 E GLThread: Error Compiling shader0:22: L0002: Undeclared variable 'f'  
